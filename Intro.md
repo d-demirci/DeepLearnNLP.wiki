@@ -1,7 +1,6 @@
-# From Machine Learning to Deep Convolutional Neural Networks
-# Basics
-The fundamental aspects of machine learning, focusing on pattern matching.
+### From Machine Learning Concepts to Deep Convolutional Neural Network Concepts
   ---
+# Basics
 The motivation for machine learning is a system that if possible, and approached correctly, would be able to find the function that transforms input to output with a very high degree of accuracy. The important aspect is it's capability to find the answer.
 
 ## Techniques
