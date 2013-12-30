@@ -171,13 +171,6 @@ If we're lucky, the error function has only one crater. Either that, or the init
 So the initial weights are crucial.
 (And gradient descent seems pretty naive).
 
-
-# Image Recognition With Deep Learning
-
-In image recognition, the programmer can specify at the pixel level what defines each class, but that is extremely difficult and maybe even impossible. The programmer can also provide no specification whatsoever, and combine a lot of data, a  neural network with intermediate layers, and some badass learning algorithms for the classifier to learn the specification of each class from the ground up. That's deep learning.
-
-A multi-layered neural network is a good architecture for learning features
-
 ## Deep Convolutional Neural Nets
 Deep CNNs (often simply referred to as CNNs) are a type of deep neural nets. They were used by the winning teams at ImageNet 2012 and ImageNet 2013. They were used in 2012 for the first time at ImageNet and thrashed competing classifiers, which had been built by world class computer vision teams. 
 
