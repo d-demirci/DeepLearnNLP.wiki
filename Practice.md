@@ -1,5 +1,4 @@
-
- Guides you through how to play with DeepLearnNLP to increase performance and see what it has learned.
+Guides you through how to play with DeepLearnNLP to increase performance and see what it has learned.
 
 ### Step 1: get DeepLearnNLP up and running
 note: you need to have Matlab installed or an Octave terminal
