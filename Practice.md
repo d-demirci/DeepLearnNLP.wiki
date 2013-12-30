@@ -1,7 +1,8 @@
-Guides you through how to play with DeepLearnNLP to increase performance and see what it has learned.
-Step 1: Get DeepLearnNLP up and running
-Step 2: Play with DeepLearnNLP's parameters to increase performance
-Step 3: See what DeepLearnNLP has learned (you might just want to skip to this)
+Guides you through how to play with DeepLearnNLP to increase performance and see what it has learned.  
+
+Step 1: Get DeepLearnNLP up and running  
+Step 2: Play with DeepLearnNLP's parameters to increase performance  
+Step 3: See what DeepLearnNLP has learned (you might just want to skip to this)  
 
 ### Step 1: Get DeepLearnNLP up and running
 Note: You need to have Matlab installed. Matlab isn't open source, which isn't cool, so I will try to get a python equivalent working
