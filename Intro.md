@@ -10,7 +10,7 @@ That's pretty abstract, so it might help to think of examples of 'inputs of inte
 - finding the function that maps 'stock market data' to 'future stock prices'
 - finding the function that maps 'google car video footage' to  'road signs and human obstacles present'  
 - finding the function that maps 'medical patient's symptoms & data' to  'illness'  
-The list goes on... if you can think of any original ones, add them to the wiki!
+The list goes on... if you can think of any original ones, add them here!
 
 ## Techniques
 
