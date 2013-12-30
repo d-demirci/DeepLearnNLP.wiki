@@ -31,7 +31,7 @@ numhid2 = 200;        % number of neurons in lower hidden layer
 init_wt = 0.01;       % standard deviation of Gaussian pdf from which to sample initial weights`
 the error, measured by cross entropy on the validation set, is **3.6**.  
 
-#### initial weights
+#### Initial weights
 Because gradient descent finds the local minimum with respect to weights, initial weights are important. In this network, initial weights are randomly sampled from a Gaussian probability distribution with zero mean, and a programmer-defined standard deviation, denoted `init_wt`.
 
 With
@@ -47,16 +47,16 @@ Optimal init_wt was 0.3, 30 times higher than default value. It seems that there
 
 With `init_wt = 1`, final CE was bad, so it seems there are just lots of craters of varying depth, and possibly they start getting shallower past a certain distance from the origin. Interesting to see that the higher init_wt, the higher the initial CE, so extreme weight values yield bad results on average.  
 
-#### learning rate
+#### Learning rate
 ...
 
-#### momentum
+#### Momentum
 ...
 
-#### batchsize
+#### Batchsize
 ...
 
-#### layer width
+#### Number of Neurons
 ...
 
 
