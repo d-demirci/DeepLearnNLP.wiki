@@ -13,10 +13,10 @@ Note: You need to have Matlab installed. Matlab isn't open source, which isn't c
 
 
 ### Step 2: Play with DeepLearnNLP's parameters to increase performance
-Note: You can tweak each of the parameters mentioned by modifying train.m
+Note: You can tweak each of the parameters mentioned by modifying train.m.
 
 #### initial weights
-...
+As explained in the [wiki intro] (https://github.com/HoldenCaulfieldRye/DeepLearnNLP/wiki/Intro), machine learning consists in finding the function which maps input to output with most accuracy, and a neural network generates candidate functions by changing the weights that connect neurons together. 
 
 #### learning rate
 ...
