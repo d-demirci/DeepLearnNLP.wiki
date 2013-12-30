@@ -1,7 +1,16 @@
 ### From Machine Learning Concepts to Deep Convolutional Neural Network Concepts
+To give you an intuitive but deeper understanding for how deep learning works, and the specifics of the convolutional neural network architecture used in DeepLearnNLP, this page takes from 
   ---
 # Basics
-The motivation for machine learning is a system that if possible, and approached correctly, would be able to find the function that transforms input to output with a very high degree of accuracy. The important aspect is it's capability to find the answer.
+The motivation for machine learning is to find the function that maps an input of interest to an output of interest, with a very high degree of accuracy. The objectives are to find (1) as quickly as possible the (2) most accurate function in the (3) broadest possible set of candidate functions.
+That's pretty abstract, so it might help to think of examples of 'inputs of interest' and 'outputs of interest':
+- finding the function that maps 'facebook photos' to 'facebook users present in it'  
+- finding the function that maps 'facebook inbox message text' to 'goods or services sought by user (if any)'  
+- finding the function that maps 'tourist smartphone photos' to 'the monument present in it' (then link to wikipedia page)  
+- finding the function that maps 'stock market data' to 'future stock prices'
+- finding the function that maps 'google car video footage' to  'road signs and human obstacles present'  
+- finding the function that maps 'medical patient's symptoms & data' to  'illness'  
+The list goes on... if you can think of any original ones, add them to the wiki!
 
 ## Techniques
 
@@ -16,8 +25,8 @@ The **training / learning phase** now uses the training data as it begins to for
 
 It's supervised because the data is labeled and it's classification because there can only be one correct answer from a known set.
 
-### Unsupervised learning with regression.
-Training using **unlabeled data** let's the system find previously unknown ways of grouping the input, finding relationships (**clustering**).
+### Unsupervised learning with regression
+Training using **unlabeled data** lets the system find previously unknown ways of grouping the input, finding relationships (**clustering**).
 If the outcome contains variables (a formula for example) it's called regression.
 
 *To do : example.*
