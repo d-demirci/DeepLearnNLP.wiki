@@ -1,7 +1,6 @@
 Welcome to the DeepLearnNLP wiki!
 
 [**Intro**](https://github.com/HoldenCaulfieldRye/DeepLearnNLP/wiki/Intro): from machine learning concepts to deep convolutional neural network concepts
-https://github.com/HoldenCaulfieldRye/DeepLearnNLP/wiki/Intro
 
 [**Practice**] (https://github.com/HoldenCaulfieldRye/DeepLearnNLP/wiki/Practice): playing with DeepLearnNLP to increase performance and see what it has learned
 
