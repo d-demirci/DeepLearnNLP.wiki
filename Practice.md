@@ -1,7 +1,7 @@
 Guides you through how to play with DeepLearnNLP to increase performance and see what it has learned.
 
-### Step 1: get DeepLearnNLP up and running
-note: you need to have Matlab installed or an Octave terminal
+### Step 1: Get DeepLearnNLP up and running
+Note: You need to have Matlab installed. Matlab isn't open source, which isn't cool, so I will try to get a python equivalent working
 - pull the DeepLearnNLP repo  
 - check out the raw data: the sentences are chopped up into 4-word phrases which are used to train the network to predict the 4-th word in a phrase  
 - open data.m  
@@ -12,4 +12,36 @@ note: you need to have Matlab installed or an Octave terminal
 - you can now start training the network! `model = train(k)` will train the network for k epochs, and assign the result to `model`  
 
 
-### Step 2: Playing with DeepLearnNLP's parameters to increase performance
+### Step 2: Play with DeepLearnNLP's parameters to increase performance
+Note: You can tweak each of the parameters mentioned by modifying train.m
+
+#### initial weights
+...
+
+#### learning rate
+...
+
+#### momentum
+...
+
+#### batchsize
+...
+
+#### layer width
+...
+
+
+
+### Step 3: See what DeepLearnNLP has learned
+#### Words as Vectors
+In order to learn the relationships between words, the first hidden layer turns them into multi-dimensional vectors, for which each dimension represents a characteristic. As the network's performance rises, locally optimal characteristics are chosen, without any human interference. The similarity between words can then be measured as the Euclidean distance between their vector counterparts.  
+This is similar to - though of course much less elaborate than - Google's [word2vec] (https://code.google.com/p/word2vec/) open-source deep learning tool, described in [this] (http://gigaom.com/2013/08/16/were-on-the-cusp-of-deep-learning-for-the-masses-you-can-thank-google-later/) Gigaom article.  
+
+`display_nearest_words()` can be used to get an idea of the vector space created by DeepLearnNLP.  
+For example, ...
+
+#### Predicting the Next Word
+The machine learning task is to predict the 4th word in a phrase, given the first 3 words. I personally find the means with which this task is achieved more interesting than the end, but it's still interesting to look at the resulting performance.
+
+`predict_next_word() can be used to evaluate the performance.`
+
