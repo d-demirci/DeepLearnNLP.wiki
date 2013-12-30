@@ -1,4 +1,7 @@
 Guides you through how to play with DeepLearnNLP to increase performance and see what it has learned.
+Step 1: Get DeepLearnNLP up and running
+Step 2: Play with DeepLearnNLP's parameters to increase performance
+Step 3: See what DeepLearnNLP has learned (you might just want to skip to this)
 
 ### Step 1: Get DeepLearnNLP up and running
 Note: You need to have Matlab installed. Matlab isn't open source, which isn't cool, so I will try to get a python equivalent working
@@ -13,10 +16,35 @@ Note: You need to have Matlab installed. Matlab isn't open source, which isn't c
 
 
 ### Step 2: Play with DeepLearnNLP's parameters to increase performance
-Note: You can tweak each of the parameters mentioned by modifying train.m.
+Note 1: You can tweak yourself each of the parameters mentioned by modifying train.m  
+Note 2: Each tweak mentioned below is (to the best of my knowledge) the optimal tweak, found as the result of trial and error  
+Note 2: The comments below assume knowledge equivalent to the contents of the [wiki intro] (https://github.com/HoldenCaulfieldRye/DeepLearnNLP/wiki/Intro)  
+
+#### default parameter values
+With  
+`batchsize = 100;
+learning_rate = 0.1; 
+momentum = 0.9;
+numhid1 = 50;         % number of neurons in upper hidden layer
+numhid2 = 200;        % number of neurons in lower hidden layer
+init_wt = 0.01;       % standard deviation of Gaussian pdf from which to sample initial weights`
+the error, measured by cross entropy on the validation set, is **3.6**.  
 
 #### initial weights
-As explained in the [wiki intro] (https://github.com/HoldenCaulfieldRye/DeepLearnNLP/wiki/Intro), machine learning consists in finding the function which maps input to output with most accuracy, and a neural network generates candidate functions by changing the weights that connect neurons together. 
+Because gradient descent finds the local minimum with respect to weights, initial weights are important. In this network, initial weights are randomly sampled from a Gaussian probability distribution with zero mean, and a programmer-defined standard deviation, denoted `init_wt`.
+
+With
+`batchsize = 100; 
+learning_rate = 0.1;
+momentum = 0.9;
+numhid1 = 50; 
+numhid2 = 200;
+init_wt = 0.3;`
+the cross entropy is **2.83**.
+
+Optimal init_wt was 0.3, 30 times higher than default value. It seems that there are some deeper bowls (or to use the wiki's colloquial term, 'craters') in the error function a little further away from origin than 0.01 std dev can reach. 
+
+With `init_wt = 1`, final CE was bad, so it seems there are just lots of craters of varying depth, and possibly they start getting shallower past a certain distance from the origin. Interesting to see that the higher init_wt, the higher the initial CE, so extreme weight values yield bad results on average.  
 
 #### learning rate
 ...
