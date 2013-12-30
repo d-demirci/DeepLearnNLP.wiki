@@ -1,5 +1,5 @@
 ### From Machine Learning Concepts to Deep Convolutional Neural Network Concepts
-To give you an intuitive but deeper understanding for how deep learning works, and the specifics of the convolutional neural network architecture used in DeepLearnNLP, this page takes from 
+To give you an intuitive but deeper understanding for how deep learning works, and the specifics of the convolutional neural network architecture used in DeepLearnNLP.
   ---
 # Basics
 The motivation for machine learning is to find the function that maps an input of interest to an output of interest, with a very high degree of accuracy. The objectives are to find (1) as quickly as possible the (2) most accurate function in the (3) broadest possible set of candidate functions.
