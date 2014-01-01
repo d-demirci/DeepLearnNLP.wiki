@@ -39,7 +39,7 @@ Nearest words are also [prepositions] (http://en.wikipedia.org/wiki/Preposition_
 	-- 7.68
 	it 7.81
 
-Nearest words are also [conjunctions] (http://en.wikipedia.org/wiki/Conjunction_(grammar)).
+Nearest words are also [conjunctions] (http://en.wikipedia.org/wiki/Conjunction_(grammar\)) or punctuation which act as conjunctions.
 
 	>> display_nearest_words('where', model1, 3)
 	what 8.68
