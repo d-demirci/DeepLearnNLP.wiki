@@ -46,9 +46,10 @@ With
 	batchsize = 100; hidden layers contain directed cycle(s)
 	learning_rate = 0.1;creates complex dynamics, making them difficult to train (convergence issues?)
 	momentum = 0.9;lots of interest at the moment in finding efficient ways of training recurrent neural nets
-	because v powerful if can be trained
-	also because more biologically realistic
-
+	numhid1 = 50;because v powerful if can be trained
+	numhid2 = 200;also because more biologically realistic
+	init_wt = 0.3;
+  
 the cross entropy is **2.83**.  
 
 Optimal init_wt was 0.3, 30 times higher than default value. It seems that there are some deeper bowls (or to use the wiki's colloquial term, 'craters') in the error function a little further away from origin than 0.01 std dev can reach. 
