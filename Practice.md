@@ -43,9 +43,9 @@ With
 	 init_wt = 0.3;
 
 
-	hidden layers contain directed cycle(s)
-	creates complex dynamics, making them difficult to train (convergence issues?)
-	lots of interest at the moment in finding efficient ways of training recurrent neural nets
+	batchsize = 100; hidden layers contain directed cycle(s)
+	learning_rate = 0.1;creates complex dynamics, making them difficult to train (convergence issues?)
+	momentum = 0.9;lots of interest at the moment in finding efficient ways of training recurrent neural nets
 	because v powerful if can be trained
 	also because more biologically realistic
 
