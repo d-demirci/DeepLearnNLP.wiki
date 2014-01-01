@@ -51,11 +51,16 @@ With `init_wt = 1`, final CE was bad, so it seems there are just lots of bowls o
 The learning rate is the extent to which the weights are updated in the direction given by the partial derivatives estimated on the current mini batch. A high value can speed up convergence by bringing the weights to the bottom of the bowl with greater strides. But towards the end of training, the risk is skipping past the minimum and oscillating around it. 
 
 With  
-```batchsize = 100;   
+```batchsize = 100;  
+   
 learning_rate = {0.6, 0.2, 0.1, 0.05};  
+
 momentum = 0.9;  
+
 numhid1 = 50;   
+
 numhid2 = 200;  
+
 init_wt = 0.4;```  
 [...]  
 ```if this_chunk_CE < 4.5  
