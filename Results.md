@@ -59,3 +59,45 @@ Nearest words are also [adverbs] (http://en.wikipedia.org/wiki/Adverb) which con
 The machine learning task is to predict the 4th word in a phrase, given the first 3 words. I personally find the means with which this task is achieved more interesting than the end, but it's still interesting to look at the resulting performance.
 
 `predict_next_word()` can be used to evaluate the performance.
+
+	>> predict_next_word('john', 'might', 'be', model1, 3);
+	john might be . Prob: 0.17911
+	john might be right Prob: 0.16564
+	john might be like Prob: 0.11167
+
+
+	>> predict_next_word('take','many','of', model1, 3)
+	take many of us Prob: 0.42744
+	take many of these Prob: 0.18398
+	take many of them Prob: 0.08584
+
+
+	>> predict_next_word('her', 'school', 'was', model1, 4)
+	her school was nt Prob: 0.64191
+	her school was like Prob: 0.14731
+	her school was her Prob: 0.02892
+	her school was good Prob: 0.02468
+
+
+	>> predict_next_word('go','make','more', model1, 4)
+	go make more money Prob: 0.79201
+	go make more than Prob: 0.10646
+	go make more work Prob: 0.01444
+	go make more music Prob: 0.01274
+
+
+	>> predict_next_word('just','like','those', model1, 4)
+	just like those who Prob: 0.44391
+	just like those . Prob: 0.34331
+	just like those people Prob: 0.10128
+	just like those days Prob: 0.02841
+
+
+	>> predict_next_word('my','american','school', model1, 5)
+	my american school . Prob: 0.39638
+	my american school ? Prob: 0.18532
+	my american school , Prob: 0.11178
+	my american school officials Prob: 0.07184
+	my american school and Prob: 0.04623
+
+
