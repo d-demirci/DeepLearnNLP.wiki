@@ -24,7 +24,7 @@ Note 2: The comments below assume knowledge equivalent to the contents of the [w
 #### default parameter values
 With  
 
-	 hidden layers contain directed cycle(s)
+	hidden layers contain directed cycle(s)
 		 creates complex dynamics, making them difficult to train (convergence issues?)
 		 lots of interest at the moment in finding efficient ways of training recurrent neural nets
 			 because v powerful if can be trained
