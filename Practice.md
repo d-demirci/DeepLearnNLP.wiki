@@ -23,18 +23,21 @@ Note 2: The comments below assume knowledge equivalent to the contents of the [w
 
 #### default parameter values
 With  
-```batchsize = 100;  
-learning_rate = 0.1;   
-momentum = 0.9;  
-numhid1 = 50;         % number of neurons in upper hidden layer  
-numhid2 = 200;        % number of neurons in lower hidden layer  
-init_wt = 0.01;       % standard deviation of Gaussian pdf from which to sample initial weights```  
+
+	batchsize = 100;  
+	learning_rate = 0.1;   
+	momentum = 0.9;  
+	numhid1 = 50;         % number of neurons in upper hidden layer  
+	numhid2 = 200;        % number of neurons in lower hidden layer  
+	init_wt = 0.01;       % standard deviation of Gaussian pdf from which to sample initial weights
+
 the error, measured by cross entropy on the validation set, is **3.6**.  
 
 #### Initial weights
 Because gradient descent finds the local minimum with respect to weights, initial weights are important. In this network, initial weights are randomly sampled from a Gaussian probability distribution with zero mean, and a programmer-defined standard deviation, denoted `init_wt`.  
 
 With  
+
 	batchsize = 100;
 	learning_rate = 0.1;
 	momentum = 0.9;
