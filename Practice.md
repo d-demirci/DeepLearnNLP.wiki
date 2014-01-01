@@ -35,19 +35,12 @@ the error, measured by cross entropy on the validation set, is **3.6**.
 Because gradient descent finds the local minimum with respect to weights, initial weights are important. In this network, initial weights are randomly sampled from a Gaussian probability distribution with zero mean, and a programmer-defined standard deviation, denoted `init_wt`.  
 
 With  
-	 batchsize = 100;   
-	 learning_rate = 0.1;
-	 momentum = 0.9;
-	 numhid1 = 50; 
-	 numhid2 = 200;
-	 init_wt = 0.3;
-
 
 	batchsize = 100;
 	learning_rate = 0.1;
 	momentum = 0.9;
 	numhid1 = 50;
-	numhid2 = 200;also because more biologically realistic
+	numhid2 = 200;
 	init_wt = 0.3;
   
 the cross entropy is **2.83**.  
