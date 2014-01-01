@@ -41,6 +41,8 @@ With
 	 numhid1 = 50; 
 	 numhid2 = 200;
 	 init_wt = 0.3;
+
+
 	hidden layers contain directed cycle(s)
 		 creates complex dynamics, making them difficult to train (convergence issues?)
 		 lots of interest at the moment in finding efficient ways of training recurrent neural nets
