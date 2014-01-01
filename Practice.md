@@ -23,13 +23,6 @@ Note 2: The comments below assume knowledge equivalent to the contents of the [w
 
 #### default parameter values
 With  
-
-hidden layers contain directed cycle(s)
-		 creates complex dynamics, making them difficult to train (convergence issues?)
-		 lots of interest at the moment in finding efficient ways of training recurrent neural nets
-			 because v powerful if can be trained
-			 also because more biologically realistic
-
 ```batchsize = 100;  
 learning_rate = 0.1;   
 momentum = 0.9;  
@@ -42,12 +35,17 @@ the error, measured by cross entropy on the validation set, is **3.6**.
 Because gradient descent finds the local minimum with respect to weights, initial weights are important. In this network, initial weights are randomly sampled from a Gaussian probability distribution with zero mean, and a programmer-defined standard deviation, denoted `init_wt`.  
 
 With  
-	batchsize = 100;   
-	learning_rate = 0.1;
-	momentum = 0.9;
-	numhid1 = 50; 
-	numhid2 = 200;
-	init_wt = 0.3;
+	 batchsize = 100;   
+	 learning_rate = 0.1;
+	 momentum = 0.9;
+	 numhid1 = 50; 
+	 numhid2 = 200;
+	 init_wt = 0.3;
+	hidden layers contain directed cycle(s)
+		 creates complex dynamics, making them difficult to train (convergence issues?)
+		 lots of interest at the moment in finding efficient ways of training recurrent neural nets
+			 because v powerful if can be trained
+			 also because more biologically realistic
 the cross entropy is **2.83**.  
 
 Optimal init_wt was 0.3, 30 times higher than default value. It seems that there are some deeper bowls (or to use the wiki's colloquial term, 'craters') in the error function a little further away from origin than 0.01 std dev can reach. 
