@@ -12,6 +12,8 @@ This is similar to - though of course much less elaborate than - Google's [word2
 	should 7.88
 	might 8.01
 
+Nearest words are also verbs, conjugated in the present tense, whose spelling is identical for all personal pronouns (I, you, he, she, we, they).
+
 	>> display_nearest_words('i', model1, 5)
 	we 6.34
 	they 6.58
@@ -19,6 +21,7 @@ This is similar to - though of course much less elaborate than - Google's [word2
 	he 6.87
 	she 6.92
 
+Nearest words are also [personal pronouns] (http://en.wikipedia.org/wiki/Personal_pronoun).
 
 	>> display_nearest_words('for', model1, 5)
 	with 8.09
@@ -27,13 +30,7 @@ This is similar to - though of course much less elaborate than - Google's [word2
 	own 8.80
 	's 8.81
 
-
-	>> display_nearest_words('never', model1, 5)
-	nt 7.86
-	not 8.15
-	i 8.24
-	center 8.57
-	city 8.59
+Nearest words are also [prepositions] (http://en.wikipedia.org/wiki/Preposition_and_postposition).
 
 	>> display_nearest_words('but', model1, 5)
 	and 7.37
@@ -42,21 +39,20 @@ This is similar to - though of course much less elaborate than - Google's [word2
 	-- 7.68
 	it 7.81
 
+Nearest words are also [conjunctions] (http://en.wikipedia.org/wiki/Conjunction_(grammar)).
 
-	>> display_nearest_words('where', model1, 5)
+	>> display_nearest_words('where', model1, 3)
 	what 8.68
 	when 8.70
 	who 8.76
-	they 8.88
-	it 8.91
 
-	>> display_nearest_words('how', model1, 5)
-	what 9.06
-	nt 9.18
-	but 9.22
-	it 9.23
-	where 9.24
+Nearest words are also [interrogative pro-adverbs](http://en.wikipedia.org/wiki/Interrogative_word) (why is absent because it isn't part of the learned vocabulary).
 
+	>> display_nearest_words('never', model1, 2)
+	nt 7.86
+	not 8.15
+
+Nearest words are also [adverbs] (http://en.wikipedia.org/wiki/Adverb) which connote negation.
 
 
 #### Predicting the Next Word
