@@ -7,12 +7,12 @@ Step 3: See what DeepLearnNLP has learned (you might just want to skip to this)
 ### Step 1: Get DeepLearnNLP up and running
 Note: You need to have Matlab installed. Matlab isn't open source, which isn't cool, so I will try to get a python equivalent working
 - pull the DeepLearnNLP repo  
-- check out the raw data: the sentences are chopped up into 4-word phrases which are used to train the network to predict the 4-th word in a phrase  
-- open data.m  
+- double click on raw_sentences.txt to check out the raw data: the sentences are chopped up into 4-word phrases which are used to train the network to predict the 4-th word in a phrase  
+- in shell: `matlab data.m`
 - typing `load data.mat` into your matlab/octave terminal organises the raw data  
-- `fieldnames(data)` provides access to the processed data files  
 - `data.vocab` prints the (admittedly limited!) vocabulary that the network is to be trained on  
 - `[train_x, train_t, valid_x, valid_t, test_x, test_t, vocab] = load_data(100)` pre-processes the data: loads the data, separates it into inputs and target, and makes mini-batches of size 100 for the training set  
+- double click on train.m and fprop.m to take a look at the code for training and backpropagation
 - you can now start training the network! `model = train(k)` will train the network for k epochs, and assign the result to `model`  
 
 
