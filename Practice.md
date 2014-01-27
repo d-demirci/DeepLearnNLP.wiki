@@ -11,7 +11,7 @@ Note: You need to have Matlab installed. Matlab isn't open source, which isn't c
 - in shell: `matlab data.m`
 - typing `load data.mat` into your matlab/octave terminal organises the raw data  
 - `data.vocab` prints the (admittedly limited!) vocabulary that the network is to be trained on  
-- `[train_x, train_t, valid_x, valid_t, test_x, test_t, vocab] = load_data(100)` pre-processes the data: loads the data, separates it into inputs and target, and makes mini-batches of size 100 for the training set  
+- `[train_x, train_t, valid_x, valid_t, test_x, test_t, vocab] = load_data(100)` pre-processes the data (Ctrl-Y TO PASTE ON MATLAB LINUX!): loads the data, separates it into inputs and target, and makes mini-batches of size 100 for the training set  
 - double click on train.m and fprop.m to take a look at the code for training and backpropagation
 - you can now start training the network! `model = train(k)` will train the network for k epochs, and assign the result to `model`  
 
